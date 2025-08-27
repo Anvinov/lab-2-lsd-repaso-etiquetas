@@ -1,0 +1,105 @@
+h1 {
+    /* Fuente principal para los títulos h1 */
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    /* Tamaño del texto de los h1 */
+    font-size: 30px;
+    /* Color del texto de los h1 */
+    color: blueviolet;
+}
+
+p, h2 {
+    /* Fuente usada para párrafos y títulos h2 */
+    font-family: 'Times New Roman', Times, serif;
+    /* Color del texto de p y h2 */
+    color: blueviolet;
+}
+
+div {
+    /* Fuente usada en los div */
+    font-family: Arial, Helvetica, sans-serif;
+    /* Tamaño del texto dentro de div */
+    font-size: 15px;
+    /* Color del texto en div */
+    color: black;
+}
+
+img {
+    /* Altura de las imágenes fijada en 80 píxeles */
+    height: 80px;
+}
+
+.div-title {
+    /* Espaciado interno a la izquierda dentro del div con clase "div-title" */
+    padding-left: 300px;
+}
+
+.grid-container {
+    /* Convierte el contenedor en un grid */
+    display: grid;
+    /* Divide el grid en 3 columnas iguales (33% cada una) */
+    grid-template-columns: 33% 33% 33%;
+    /* Espacio entre los elementos del grid */
+    gap: 13px;
+}
+
+.grid-item {
+    /* Espaciado interno en cada ítem del grid */
+    padding: 20px;
+    /* Bordes redondeados en los ítems del grid */
+    border-radius: 15px;
+}
+
+.div-right {
+    /* Alineación del texto a la derecha */
+    text-align: right;
+    /* Color de fondo rosado */
+    background-color: #ff7dc2;
+    /* Borde sólido color fucsia */
+    border: 2px #ff0088 solid;
+}
+
+.div-center {
+    /* Alineación del texto al centro */
+    text-align: center;
+    /* Color de fondo verde claro */
+    background-color: #cbff7d;
+    /* Borde sólido verde */
+    border: 2px #99ff00 solid;
+}
+
+.div-left {
+    /* Alineación del texto a la izquierda */
+    text-align: left;
+    /* Color de fondo azul */
+    background-color: #7d7dff;
+    /* Borde sólido azul más intenso */
+    border: 2px #0000ff solid;
+}
+
+#grid-header {
+    /* Convierte el header en grid */
+    display: grid;
+    /* Divide en 2 columnas: 33% y 67% */
+    grid-template-columns: 33% 67%;
+    /* Espacio entre columnas */
+    gap: 15px;
+}
+
+#footer {
+    /* Margen superior del footer */
+    margin-top: 13px;
+    /* Espaciado interno a la izquierda */
+    padding-left: 80px;
+    /* Espaciado interno arriba */
+    padding-top: 30px;
+    /* Color de fondo beige */
+    background-color: #ffe9cd;
+    /* Borde sólido color durazno */
+    border: 2px #ffd8a6 solid;
+    /* Bordes redondeados */
+    border-radius: 10px;
+    /* Alineación del texto al centro */
+    text-align: center;
+    /* Color del texto violeta */
+    color: blueviolet;
+}
